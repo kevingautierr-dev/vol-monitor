@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-03T20:10+00:00",
+  "generated_utc": "2026-12-03T21:34+00:00",
   "pairs": {
     "SPX": {
       "available": true,
@@ -8,19 +8,19 @@
       "rv_col": "cc_21",
       "term_filter": true,
       "latest": {
-        "date": "2026-12-02",
-        "iv": 18.38,
-        "rv": 31.42,
+        "date": "2026-12-03",
+        "iv": 18.46,
+        "rv": 31.38,
         "rv_estimator": "cc_21",
-        "spread_vol_pts": -13.04,
+        "spread_vol_pts": -12.92,
         "ratio": 0.59,
-        "spread_z": -4.22,
-        "iv_rank_1y": 21.9,
-        "iv_pct_1y": 63.1,
+        "spread_z": -4.04,
+        "iv_rank_1y": 22.3,
+        "iv_pct_1y": 65.5,
         "signal": 0,
         "signal_label": "Neutre",
         "term_filter": true,
-        "ts_slope_vol_pts": 1.87,
+        "ts_slope_vol_pts": 1.85,
         "curve": "contango"
       }
     },
@@ -52,17 +52,17 @@
       "rv_col": "yz_21",
       "term_filter": false,
       "latest": {
-        "date": "2026-12-02",
-        "iv": 17.38,
-        "rv": 14.14,
+        "date": "2026-12-03",
+        "iv": 17.2,
+        "rv": 13.69,
         "rv_estimator": "yz_21",
-        "spread_vol_pts": 3.24,
-        "ratio": 1.23,
-        "spread_z": -1.08,
-        "iv_rank_1y": 16.1,
-        "iv_pct_1y": 33.3,
-        "signal": -1,
-        "signal_label": "Vol bon march\u00e9",
+        "spread_vol_pts": 3.51,
+        "ratio": 1.26,
+        "spread_z": -0.99,
+        "iv_rank_1y": 15.2,
+        "iv_pct_1y": 29.0,
+        "signal": 0,
+        "signal_label": "Neutre",
         "term_filter": false
       }
     }
