@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-09T01:19+00:00",
+  "generated_utc": "2026-12-09T02:31+00:00",
   "pairs": {
     "SPX": {
       "available": true,
@@ -31,15 +31,15 @@
       "rv_col": "cc_21",
       "term_filter": false,
       "latest": {
-        "date": "2026-12-07",
-        "iv": 32.44,
-        "rv": 41.5,
+        "date": "2026-12-08",
+        "iv": 30.5,
+        "rv": 41.34,
         "rv_estimator": "cc_21",
-        "spread_vol_pts": -9.06,
-        "ratio": 0.78,
-        "spread_z": -2.17,
-        "iv_rank_1y": 54.3,
-        "iv_pct_1y": 94.4,
+        "spread_vol_pts": -10.84,
+        "ratio": 0.74,
+        "spread_z": -2.44,
+        "iv_rank_1y": 47.4,
+        "iv_pct_1y": 91.3,
         "signal": -1,
         "signal_label": "Vol bon march\u00e9",
         "term_filter": false
@@ -52,15 +52,15 @@
       "rv_col": "yz_21",
       "term_filter": false,
       "latest": {
-        "date": "2026-12-07",
-        "iv": 18.95,
-        "rv": 12.86,
+        "date": "2026-12-08",
+        "iv": 18.81,
+        "rv": 12.71,
         "rv_estimator": "yz_21",
-        "spread_vol_pts": 6.09,
-        "ratio": 1.47,
+        "spread_vol_pts": 6.1,
+        "ratio": 1.48,
         "spread_z": -0.12,
-        "iv_rank_1y": 23.7,
-        "iv_pct_1y": 53.6,
+        "iv_rank_1y": 23.0,
+        "iv_pct_1y": 52.0,
         "signal": 0,
         "signal_label": "Neutre",
         "term_filter": false
