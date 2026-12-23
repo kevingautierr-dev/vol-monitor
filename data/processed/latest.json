@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-23T21:54+00:00",
+  "generated_utc": "2026-12-23T23:43+00:00",
   "pairs": {
     "SPX": {
       "available": true,
@@ -52,15 +52,15 @@
       "rv_col": "yz_21",
       "term_filter": false,
       "latest": {
-        "date": "2026-12-23",
-        "iv": 15.16,
-        "rv": 13.33,
+        "date": "2026-12-21",
+        "iv": 15.92,
+        "rv": 13.53,
         "rv_estimator": "yz_21",
-        "spread_vol_pts": 1.83,
-        "ratio": 1.14,
-        "spread_z": -1.57,
-        "iv_rank_1y": 5.4,
-        "iv_pct_1y": 2.0,
+        "spread_vol_pts": 2.39,
+        "ratio": 1.18,
+        "spread_z": -1.39,
+        "iv_rank_1y": 9.0,
+        "iv_pct_1y": 10.7,
         "signal": -1,
         "signal_label": "Vol bon march\u00e9",
         "term_filter": false
