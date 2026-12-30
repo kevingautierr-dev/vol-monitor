@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-30T21:25+00:00",
+  "generated_utc": "2026-12-30T22:45+00:00",
   "pairs": {
     "SPX": {
       "available": true,
@@ -9,18 +9,18 @@
       "term_filter": true,
       "latest": {
         "date": "2026-12-30",
-        "iv": 16.76,
+        "iv": 16.82,
         "rv": 20.07,
         "rv_estimator": "cc_21",
-        "spread_vol_pts": -3.31,
+        "spread_vol_pts": -3.25,
         "ratio": 0.84,
-        "spread_z": -1.43,
-        "iv_rank_1y": 11.8,
-        "iv_pct_1y": 38.5,
+        "spread_z": -1.42,
+        "iv_rank_1y": 12.0,
+        "iv_pct_1y": 38.9,
         "signal": 0,
         "signal_label": "Neutre",
         "term_filter": true,
-        "ts_slope_vol_pts": 2.34,
+        "ts_slope_vol_pts": 2.3,
         "curve": "contango"
       }
     },
@@ -32,10 +32,10 @@
       "term_filter": false,
       "latest": {
         "date": "2026-12-30",
-        "iv": 23.06,
+        "iv": 23.05,
         "rv": 27.3,
         "rv_estimator": "cc_21",
-        "spread_vol_pts": -4.24,
+        "spread_vol_pts": -4.25,
         "ratio": 0.84,
         "spread_z": -1.04,
         "iv_rank_1y": 15.6,
